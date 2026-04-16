@@ -9,7 +9,7 @@
   :root {
     --gold: #c9a961; --gold-dim: #8a6f3a;
     --dark: #0c0b09; --dark3: #181510; --dark4: #201c14; --dark5: #282318;
-    --red: #c94444; --green: #4caf7d; --amber: #d4882a;
+    --green: #4caf7d; --amber: #d4882a; --blue: #6aaee8; --blue-soft: rgba(106,174,232,0.15); --pink: #d990c8;
     --text: #cfc0a0; --text-dim: #6a5838; --white: #f2ead8;
   }
   *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
@@ -42,7 +42,7 @@
 
   /* ── CHIP ── */
   .chip { display:inline-block; font-size:10px; letter-spacing:1px; font-weight:700; text-transform:uppercase; padding:4px 10px; border-radius:3px; white-space:nowrap; }
-  .chip.red   { background:rgba(201,68,68,0.15);  color:var(--red);   }
+  .chip.red   { background:rgba(212,136,42,0.15);  color:var(--amber);   }
   .chip.amber { background:rgba(212,136,42,0.15); color:var(--amber); }
   .chip.green { background:rgba(76,175,125,0.15); color:var(--green); }
   .chip.grey  { background:rgba(130,130,130,0.15);color:#aaa;         }
@@ -103,11 +103,11 @@
   .callout { padding:16px 18px; border-radius:3px; border-left:4px solid; }
   .callout.amber { background:rgba(212,136,42,0.06); border-color:var(--amber); }
   .callout.green { background:rgba(76,175,125,0.06); border-color:var(--green); }
-  .callout.red   { background:rgba(201,68,68,0.06);  border-color:var(--red);   }
+  .callout.red   { background:rgba(212,136,42,0.06);  border-color:var(--amber);   }
   .callout.gold  { background:rgba(201,169,97,0.06); border-color:var(--gold);  }
   .callout h4 { font-size:10px; font-weight:700; letter-spacing:2px; text-transform:uppercase; text-align:center; margin-bottom:8px; }
   .callout.amber h4 { color:var(--amber); } .callout.green h4 { color:var(--green); }
-  .callout.red h4 { color:var(--red); } .callout.gold h4 { color:var(--gold); }
+  .callout.red h4 { color:var(--blue); } .callout.gold h4 { color:var(--gold); }
   .callout p { font-size:13px; line-height:1.75; color:var(--text); text-align:center; }
 
   /* ── KPI ── */
@@ -134,11 +134,11 @@
   .cmi value { display:block; font-size:clamp(12px,2vw,14px); font-weight:600; color:var(--white); }
   .score-band { width:100%; background:var(--dark3); border:1px solid rgba(201,169,97,0.2); border-radius:4px; padding:clamp(16px,3vw,22px) clamp(18px,3vw,30px); display:flex; align-items:center; gap:18px; flex-wrap:wrap; max-width:720px; margin:0 auto; }
   .sb-label { font-size:10px; letter-spacing:3px; text-transform:uppercase; color:var(--text-dim); white-space:nowrap; }
-  .sb-score { font-family:'Playfair Display',serif; font-size:clamp(40px,8vw,62px); font-weight:900; color:var(--red); line-height:1; }
+  .sb-score { font-family:'Playfair Display',serif; font-size:clamp(40px,8vw,62px); font-weight:900; color:var(--white); line-height:1; }
   .sb-of { font-size:16px; color:var(--text-dim); font-family:'Playfair Display',serif; }
   .sb-track { flex:1; min-width:60px; height:8px; background:var(--dark5); border-radius:4px; overflow:hidden; }
   .sb-fill { height:100%; border-radius:4px; }
-  .sb-verdict { font-size:12px; font-weight:700; color:var(--red); letter-spacing:1px; }
+  .sb-verdict { font-size:12px; font-weight:700; color:var(--blue); letter-spacing:1px; }
   .cover-footer { padding:clamp(14px,2vw,20px) clamp(20px,6vw,64px); display:flex; justify-content:space-between; align-items:center; border-top:1px solid rgba(201,169,97,0.12); flex-wrap:wrap; gap:8px; }
   .ag-name { font-family:'Playfair Display',serif; font-size:clamp(15px,2.5vw,18px); font-weight:700; color:var(--gold); }
   .ag-sub { font-size:9px; letter-spacing:3px; color:var(--gold-dim); text-transform:uppercase; }
@@ -176,10 +176,10 @@
     </div>
     <div class="score-band">
       <div class="sb-label">Overall<br>Digital Health</div>
-      <div class="sb-score">18</div>
+      <div class="sb-score" style="color:var(--white);">18</div>
       <div class="sb-of">/100</div>
-      <div class="sb-track"><div class="sb-fill" style="width:18%;background:linear-gradient(90deg,var(--red),var(--amber));"></div></div>
-      <div class="sb-verdict">⚠ Critical · Digital Presence Nearly Non-Existent</div>
+      <div class="sb-track"><div class="sb-fill" style="width:18%;background:linear-gradient(90deg,var(--blue),var(--gold));"></div></div>
+      <div class="sb-verdict">⚠ Online Absence · Customers Are Looking and Not Finding You</div>
     </div>
   </div>
   <div class="cover-footer">
@@ -194,7 +194,7 @@
   <div class="gold-bar"></div>
   <div class="page-header">
     <div class="eyebrow">Section 01 · Platform Health Overview</div>
-    <div class="h1">Digital Scorecard &<em> Key Signals</em></div>
+    <div class="h1">The Online Absence<em> Report</em></div>
     <div class="page-num">02 / 05</div>
   </div>
   <div class="page-body">
@@ -204,9 +204,9 @@
       <div class="radial-wrap">
         <svg width="100%" height="auto" viewBox="0 0 110 110" preserveAspectRatio="xMidYMid meet">
           <circle cx="55" cy="55" r="44" fill="none" stroke="var(--dark5)" stroke-width="12"/>
-          <circle cx="55" cy="55" r="44" fill="none" stroke="var(--red)" stroke-width="12"
+          <circle cx="55" cy="55" r="44" fill="none" stroke="var(--amber)" stroke-width="12"
             style="stroke-dasharray:55 276;" stroke-linecap="round" transform="rotate(-90 55 55)"/>
-          <text x="55" y="60" text-anchor="middle" font-family="Playfair Display,serif" font-size="26" font-weight="900" fill="var(--red)">20</text>
+          <text x="55" y="60" text-anchor="middle" font-family="Playfair Display,serif" font-size="26" font-weight="900" fill="var(--amber)">20</text>
         </svg>
         <div class="radial-name">Instagram</div>
         <div class="radial-sub">15 followers · 38 weeks ago</div>
@@ -216,25 +216,25 @@
       <div class="radial-wrap">
         <svg width="100%" height="auto" viewBox="0 0 110 110" preserveAspectRatio="xMidYMid meet">
           <circle cx="55" cy="55" r="44" fill="none" stroke="var(--dark5)" stroke-width="12"/>
-          <circle cx="55" cy="55" r="44" fill="none" stroke="var(--amber)" stroke-width="12"
+          <circle cx="55" cy="55" r="44" fill="none" stroke="var(--blue)" stroke-width="12"
             style="stroke-dasharray:83 276;" stroke-linecap="round" transform="rotate(-90 55 55)"/>
-          <text x="55" y="60" text-anchor="middle" font-family="Playfair Display,serif" font-size="26" font-weight="900" fill="var(--amber)">30</text>
+          <text x="55" y="60" text-anchor="middle" font-family="Playfair Display,serif" font-size="26" font-weight="900" fill="var(--blue)">30</text>
         </svg>
         <div class="radial-name">TikTok</div>
         <div class="radial-sub">Low organic · last post 3 months</div>
-        <div class="chip amber">Dormant</div>
+        <div class="chip" style="background:rgba(106,174,232,0.15);color:var(--blue);">Dormant</div>
       </div>
 
       <div class="radial-wrap">
         <svg width="100%" height="auto" viewBox="0 0 110 110" preserveAspectRatio="xMidYMid meet">
           <circle cx="55" cy="55" r="44" fill="none" stroke="var(--dark5)" stroke-width="12"/>
-          <circle cx="55" cy="55" r="44" fill="none" stroke="var(--amber)" stroke-width="12"
+          <circle cx="55" cy="55" r="44" fill="none" stroke="var(--blue)" stroke-width="12"
             style="stroke-dasharray:138 276;" stroke-linecap="round" transform="rotate(-90 55 55)"/>
-          <text x="55" y="60" text-anchor="middle" font-family="Playfair Display,serif" font-size="26" font-weight="900" fill="var(--amber)">50</text>
+          <text x="55" y="60" text-anchor="middle" font-family="Playfair Display,serif" font-size="26" font-weight="900" fill="var(--blue)">50</text>
         </svg>
         <div class="radial-name">Google Business</div>
         <div class="radial-sub">3,653 reviews · Al Malqa</div>
-        <div class="chip amber">Growth Opportunity</div>
+        <div class="chip" style="background:rgba(106,174,232,0.12);color:var(--blue);">Growth Opportunity</div>
       </div>
 
       <div class="radial-wrap">
@@ -261,15 +261,15 @@
 
     <!-- 4 KPIs -->
     <div class="grid-4">
-      <div class="kpi" style="border-top:3px solid var(--red);">
-        <div class="kpi-num" style="color:var(--red);">15</div>
+      <div class="kpi" style="border-top:3px solid var(--blue);">
+        <div class="kpi-num" style="color:var(--amber);">15</div>
         <div class="kpi-lbl">Instagram Followers</div>
       </div>
-      <div class="kpi" style="border-top:3px solid var(--red);">
-        <div class="kpi-num" style="color:var(--red);">38w</div>
+      <div class="kpi" style="border-top:3px solid var(--blue);">
+        <div class="kpi-num" style="color:var(--amber);">38w</div>
         <div class="kpi-lbl">Since Last IG Post</div>
       </div>
-      <div class="kpi" style="border-top:3px solid var(--amber);">
+      <div class="kpi" style="border-top:3px solid var(--blue);">
         <div class="kpi-num" style="color:var(--amber);">3.6★</div>
         <div class="kpi-lbl">Google Rating (3,653 reviews)</div>
       </div>
@@ -283,24 +283,62 @@
     <div class="grid-2">
       <div class="card">
         <div class="card-title">What Exists vs What's Missing</div>
-        <div style="display:flex;flex-direction:column;gap:8px;">
+        <!-- Reach gap strip -->
+      <div style="background:var(--dark3);border:1px solid rgba(106,174,232,0.2);border-radius:4px;padding:22px 26px;">
+        <div class="card-title" style="color:var(--blue);">KSA Digital Reach vs Najd Aljanoub's Current Presence</div>
+        <div style="display:flex;flex-direction:column;gap:10px;">
+          <div>
+            <div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:6px;"><span style="color:var(--text);">📸 Instagram users in KSA</span><span style="color:var(--blue);font-weight:600;">~15M users</span></div>
+            <div style="position:relative;height:10px;background:var(--dark5);border-radius:5px;overflow:hidden;">
+              <div style="width:100%;height:100%;background:rgba(106,174,232,0.2);border-radius:5px;"></div>
+              <div style="position:absolute;top:0;left:0;width:0.0001%;height:100%;background:var(--blue);border-radius:5px;min-width:3px;"></div>
+            </div>
+            <div style="font-size:10px;color:var(--text-dim);margin-top:3px;text-align:right;">Najd Aljanoub reaches: 15 followers</div>
+          </div>
+          <div>
+            <div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:6px;"><span style="color:var(--text);">🎵 TikTok active users in KSA</span><span style="color:var(--blue);font-weight:600;">~13M users</span></div>
+            <div style="position:relative;height:10px;background:var(--dark5);border-radius:5px;overflow:hidden;">
+              <div style="width:100%;height:100%;background:rgba(106,174,232,0.2);border-radius:5px;"></div>
+              <div style="position:absolute;top:0;left:0;width:0.0002%;height:100%;background:var(--blue);border-radius:5px;min-width:3px;"></div>
+            </div>
+            <div style="font-size:10px;color:var(--text-dim);margin-top:3px;text-align:right;">Najd Aljanoub reaches: inactive for 3 months</div>
+          </div>
+          <div>
+            <div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:6px;"><span style="color:var(--text);">👻 Snapchat users in KSA</span><span style="color:var(--blue);font-weight:600;">~21M users</span></div>
+            <div style="position:relative;height:10px;background:var(--dark5);border-radius:5px;overflow:hidden;">
+              <div style="width:100%;height:100%;background:rgba(106,174,232,0.2);border-radius:5px;"></div>
+            </div>
+            <div style="font-size:10px;color:var(--text-dim);margin-top:3px;text-align:right;">Najd Aljanoub reaches: no presence</div>
+          </div>
+          <div>
+            <div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:6px;"><span style="color:var(--text);">🔍 Google searches for restaurants in Riyadh</span><span style="color:var(--blue);font-weight:600;">Millions / month</span></div>
+            <div style="position:relative;height:10px;background:var(--dark5);border-radius:5px;overflow:hidden;">
+              <div style="width:100%;height:100%;background:rgba(106,174,232,0.2);border-radius:5px;"></div>
+              <div style="position:absolute;top:0;left:0;width:2%;height:100%;background:var(--gold);border-radius:5px;"></div>
+            </div>
+            <div style="font-size:10px;color:var(--text-dim);margin-top:3px;text-align:right;">Najd Aljanoub: listed but reviews not engaged</div>
+          </div>
+        </div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:8px;">
           <div class="s-row" style="background:rgba(76,175,125,0.07);border:1px solid rgba(76,175,125,0.15);">
             <span class="s-label">🌐 Ordering website (TryOrder)</span>
             <div class="chip green">Working ✓</div>
           </div>
-          <div class="s-row" style="background:rgba(201,68,68,0.07);border:1px solid rgba(201,68,68,0.15);">
+          <div class="s-row" style="background:rgba(212,136,42,0.07);border:1px solid rgba(212,136,42,0.15);">
             <span class="s-label">📸 Instagram · 15 followers, 38w silent</span>
             <div class="chip red">Critical</div>
           </div>
           <div class="s-row" style="background:rgba(212,136,42,0.07);border:1px solid rgba(212,136,42,0.15);">
             <span class="s-label">🎵 TikTok · low engagement, 3m silent</span>
-            <div class="chip amber">Dormant</div>
+            <div class="chip" style="background:rgba(106,174,232,0.15);color:var(--blue);">Dormant</div>
           </div>
           <div class="s-row" style="background:rgba(212,136,42,0.07);border:1px solid rgba(212,136,42,0.15);">
             <span class="s-label">🔍 Google · 3.6★, responses lapsed</span>
-            <div class="chip amber">Needs Work</div>
+            <div class="chip" style="background:rgba(106,174,232,0.12);color:var(--blue);">Needs Work</div>
           </div>
-          <div class="s-row" style="background:rgba(201,68,68,0.07);border:1px solid rgba(201,68,68,0.15);">
+          <div class="s-row" style="background:rgba(212,136,42,0.07);border:1px solid rgba(212,136,42,0.15);">
             <span class="s-label">🔗 Linktree bio link · leads to dead page</span>
             <div class="chip red">Broken</div>
           </div>
@@ -321,8 +359,8 @@
           <p>The only link in the Instagram bio leads to a Linktree page that has just a WhatsApp button and a location pin · and the location pin itself leads to a broken Google share URL. Anyone clicking from Instagram ends up nowhere. This single fix would immediately restore the path from discovery to order.</p>
         </div>
         <div class="callout amber">
-          <h4>Google Reviews · Room to Grow</h4>
-          <p>With 3,653 reviews, Najd Aljanoub has a strong review volume that shows real customer engagement. A structured response strategy and active review generation campaign would meaningfully strengthen this profile and convert more Google visitors into first-time orders.</p>
+          <h4>3,653 People Reviewed You · Thousands More Are Deciding</h4>
+          <p>Every week, new customers in Riyadh search Google for their next meal. A strong, actively managed Google profile is often the single moment that converts a search into a reservation or order. This audience is already looking · the profile just needs to meet them there.</p>
         </div>
       </div>
     </div>
@@ -340,7 +378,7 @@
   <div class="gold-bar"></div>
   <div class="page-header">
     <div class="eyebrow">Section 02 · Instagram & TikTok</div>
-    <div class="h1">Barely Started,<em> Already Silent</em></div>
+    <div class="h1">Invisible Online,<em> While Customers Search</em></div>
     <div class="page-num">03 / 05</div>
   </div>
   <div class="page-body">
@@ -350,19 +388,19 @@
       <!-- Instagram -->
       <div style="display:flex;flex-direction:column;gap:18px;">
         <div class="card">
-          <div class="card-title" style="color:var(--red);">Instagram @najdaljanoub · The Numbers Tell the Story</div>
+          <div class="card-title" style="color:var(--amber);">Instagram @najdaljanoub · The Numbers Tell the Story</div>
 
           <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:20px;">
-            <div class="kpi" style="border-top:3px solid var(--red);">
-              <div class="kpi-num" style="color:var(--red);">15</div>
+            <div class="kpi" style="border-top:3px solid var(--blue);">
+              <div class="kpi-num" style="color:var(--amber);">15</div>
               <div class="kpi-lbl">Followers</div>
             </div>
             <div class="kpi">
               <div class="kpi-num" style="color:var(--white);">21</div>
               <div class="kpi-lbl">Total Posts</div>
             </div>
-            <div class="kpi" style="border-top:3px solid var(--red);">
-              <div class="kpi-num" style="color:var(--red);">38w</div>
+            <div class="kpi" style="border-top:3px solid var(--blue);">
+              <div class="kpi-num" style="color:var(--amber);">38w</div>
               <div class="kpi-lbl">Since Last Post</div>
             </div>
           </div>
@@ -372,19 +410,19 @@
               <span class="s-label">Story Highlights active</span>
               <div class="chip green">6 Highlights ✓</div>
             </div>
-            <div class="s-row" style="background:rgba(201,68,68,0.07);border:1px solid rgba(201,68,68,0.15);">
+            <div class="s-row" style="background:rgba(212,136,42,0.07);border:1px solid rgba(212,136,42,0.15);">
               <span class="s-label">Followers</span>
               <div class="chip red">Only 15</div>
             </div>
-            <div class="s-row" style="background:rgba(201,68,68,0.07);border:1px solid rgba(201,68,68,0.15);">
+            <div class="s-row" style="background:rgba(212,136,42,0.07);border:1px solid rgba(212,136,42,0.15);">
               <span class="s-label">Last post engagement (38w ago)</span>
               <div class="chip red">2 likes</div>
             </div>
-            <div class="s-row" style="background:rgba(201,68,68,0.07);border:1px solid rgba(201,68,68,0.15);">
+            <div class="s-row" style="background:rgba(212,136,42,0.07);border:1px solid rgba(212,136,42,0.15);">
               <span class="s-label">Reels published</span>
               <div class="chip red">None found</div>
             </div>
-            <div class="s-row" style="background:rgba(201,68,68,0.07);border:1px solid rgba(201,68,68,0.15);">
+            <div class="s-row" style="background:rgba(212,136,42,0.07);border:1px solid rgba(212,136,42,0.15);">
               <span class="s-label">Bio link (Linktree)</span>
               <div class="chip red">Dead / Broken</div>
             </div>
@@ -402,7 +440,7 @@
 
         <!-- Linktree breakdown -->
         <div class="card">
-          <div class="card-title" style="color:var(--red);">Bio Link Audit · Linktree Breakdown</div>
+          <div class="card-title" style="color:var(--amber);">Bio Link Audit · Linktree Breakdown</div>
           <div style="display:flex;flex-direction:column;gap:8px;">
             <div class="s-row" style="background:rgba(76,175,125,0.07);border:1px solid rgba(76,175,125,0.15);">
               <span class="s-label">WhatsApp button</span>
@@ -412,15 +450,15 @@
               <span class="s-label">Location button</span>
               <div class="chip red">Leads to error page</div>
             </div>
-            <div class="s-row" style="background:rgba(201,68,68,0.07);border:1px solid rgba(201,68,68,0.15);">
+            <div class="s-row" style="background:rgba(212,136,42,0.07);border:1px solid rgba(212,136,42,0.15);">
               <span class="s-label">Ordering link</span>
               <div class="chip red">Missing</div>
             </div>
-            <div class="s-row" style="background:rgba(201,68,68,0.07);border:1px solid rgba(201,68,68,0.15);">
+            <div class="s-row" style="background:rgba(212,136,42,0.07);border:1px solid rgba(212,136,42,0.15);">
               <span class="s-label">TikTok / Social links</span>
               <div class="chip red">Missing</div>
             </div>
-            <div class="s-row" style="background:rgba(201,68,68,0.07);border:1px solid rgba(201,68,68,0.15);">
+            <div class="s-row" style="background:rgba(212,136,42,0.07);border:1px solid rgba(212,136,42,0.15);">
               <span class="s-label">Menu link</span>
               <div class="chip red">Missing</div>
             </div>
@@ -438,15 +476,15 @@
               <span class="s-label">Content style</span>
               <div class="chip amber">Real food video ✓</div>
             </div>
-            <div class="s-row" style="background:rgba(201,68,68,0.07);border:1px solid rgba(201,68,68,0.15);">
+            <div class="s-row" style="background:rgba(212,136,42,0.07);border:1px solid rgba(212,136,42,0.15);">
               <span class="s-label">Last post</span>
               <div class="chip red">3 Months Ago</div>
             </div>
-            <div class="s-row" style="background:rgba(201,68,68,0.07);border:1px solid rgba(201,68,68,0.15);">
+            <div class="s-row" style="background:rgba(212,136,42,0.07);border:1px solid rgba(212,136,42,0.15);">
               <span class="s-label">Avg. video engagement</span>
               <div class="chip red">5 likes · 1 comment</div>
             </div>
-            <div class="s-row" style="background:rgba(201,68,68,0.07);border:1px solid rgba(201,68,68,0.15);">
+            <div class="s-row" style="background:rgba(212,136,42,0.07);border:1px solid rgba(212,136,42,0.15);">
               <span class="s-label">Paid ad campaigns</span>
               <div class="chip red">None</div>
             </div>
@@ -460,12 +498,12 @@
           <div class="card-title" style="font-size:10px;margin-bottom:12px;">Organic vs What's Needed</div>
           <div class="hbar-row">
             <div class="hbar-name">Current organic<span>~5 likes avg</span></div>
-            <div class="hbar-track"><div class="hbar-fill" style="width:1%;background:var(--red);min-width:8px;"></div></div>
-            <div class="hbar-val" style="color:var(--red);font-size:14px;">~5</div>
+            <div class="hbar-track"><div class="hbar-fill" style="width:1%;background:var(--blue);min-width:8px;"></div></div>
+            <div class="hbar-val" style="color:var(--amber);font-size:14px;">~5</div>
           </div>
           <div class="hbar-row">
             <div class="hbar-name">With consistency<span>Realistic 30d target</span></div>
-            <div class="hbar-track"><div class="hbar-fill" style="width:15%;background:var(--amber);"></div></div>
+            <div class="hbar-track"><div class="hbar-fill" style="width:15%;background:var(--blue);"></div></div>
             <div class="hbar-val" style="color:var(--amber);font-size:14px;">~500</div>
           </div>
           <div class="hbar-row">
@@ -495,7 +533,7 @@
   <div class="gold-bar"></div>
   <div class="page-header">
     <div class="eyebrow">Section 03 · Google · Website · Missing Platforms</div>
-    <div class="h1">3,653 Reviews &<em> No Active Responses</em></div>
+    <div class="h1">3,653 Voices,<em> Waiting to Be Heard</em></div>
     <div class="page-num">04 / 05</div>
   </div>
   <div class="page-body">
@@ -518,16 +556,16 @@
               <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px;"><span style="font-size:11px;color:var(--text-dim);width:20px;">4★</span><div style="flex:1;height:8px;background:var(--dark5);border-radius:4px;overflow:hidden;"><div style="width:15%;height:100%;background:#f4b942;border-radius:4px;"></div></div><span style="font-size:11px;color:var(--text-dim);width:44px;text-align:right;">~548</span></div>
               <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px;"><span style="font-size:11px;color:var(--text-dim);width:20px;">3★</span><div style="flex:1;height:8px;background:var(--dark5);border-radius:4px;overflow:hidden;"><div style="width:8%;height:100%;background:var(--amber);border-radius:4px;"></div></div><span style="font-size:11px;color:var(--text-dim);width:44px;text-align:right;">~292</span></div>
               <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px;"><span style="font-size:11px;color:var(--text-dim);width:20px;">2★</span><div style="flex:1;height:8px;background:var(--dark5);border-radius:4px;overflow:hidden;"><div style="width:8%;height:100%;background:var(--amber);border-radius:4px;"></div></div><span style="font-size:11px;color:var(--text-dim);width:44px;text-align:right;">~292</span></div>
-              <div style="display:flex;align-items:center;gap:8px;"><span style="font-size:11px;color:var(--text-dim);width:20px;">1★</span><div style="flex:1;height:8px;background:var(--dark5);border-radius:4px;overflow:hidden;"><div style="width:27%;height:100%;background:var(--red);border-radius:4px;"></div></div><span style="font-size:11px;color:var(--text-dim);width:44px;text-align:right;">~987</span></div>
+              <div style="display:flex;align-items:center;gap:8px;"><span style="font-size:11px;color:var(--text-dim);width:20px;">1★</span><div style="flex:1;height:8px;background:var(--dark5);border-radius:4px;overflow:hidden;"><div style="width:27%;height:100%;background:var(--amber);border-radius:4px;"></div></div><span style="font-size:11px;color:var(--text-dim);width:44px;text-align:right;">~987</span></div>
             </div>
           </div>
 
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px;">
             <div style="background:rgba(212,136,42,0.07);border:1px solid rgba(212,136,42,0.15);padding:12px;border-radius:3px;text-align:center;">
               <div style="font-size:10px;color:var(--text-dim);text-transform:uppercase;letter-spacing:2px;margin-bottom:4px;">Review Responses</div>
-              <div style="font-size:14px;font-weight:700;color:var(--amber);">Not Currently Active</div>
+              <div style="font-size:14px;font-weight:700;color:var(--blue);">Not Currently Active</div>
             </div>
-            <div style="background:rgba(201,68,68,0.07);border:1px solid rgba(201,68,68,0.15);padding:12px;border-radius:3px;text-align:center;">
+            <div style="background:rgba(212,136,42,0.07);border:1px solid rgba(212,136,42,0.15);padding:12px;border-radius:3px;text-align:center;">
               <div style="font-size:10px;color:var(--text-dim);text-transform:uppercase;letter-spacing:2px;margin-bottom:4px;">Reviews Awaiting Response</div>
               <div style="font-size:14px;font-weight:700;color:var(--amber);">Needs Engagement</div>
             </div>
@@ -536,11 +574,11 @@
           <!-- Recent reviews -->
           <div style="display:flex;flex-direction:column;gap:8px;">
             <div style="background:rgba(76,175,125,0.06);border:1px solid rgba(76,175,125,0.15);border-radius:3px;padding:12px 14px;">
-              <div style="display:flex;justify-content:space-between;margin-bottom:4px;"><span style="font-size:11px;color:var(--green);">★★★★★ · 6 hours ago</span><div class="chip amber">No Recent Reply</div></div>
+              <div style="display:flex;justify-content:space-between;margin-bottom:4px;"><span style="font-size:11px;color:var(--green);">★★★★★ · 6 hours ago</span><div class="chip" style="background:rgba(106,174,232,0.12);color:var(--blue);">No Recent Reply</div></div>
               <div style="font-size:12px;color:var(--text);">Food & service excellent · loyal customer, first delivery order noted.</div>
             </div>
             <div style="background:rgba(76,175,125,0.06);border:1px solid rgba(76,175,125,0.15);border-radius:3px;padding:12px 14px;">
-              <div style="display:flex;justify-content:space-between;margin-bottom:4px;"><span style="font-size:11px;color:var(--green);">★★★★★ · 13 hours ago</span><div class="chip amber">No Recent Reply</div></div>
+              <div style="display:flex;justify-content:space-between;margin-bottom:4px;"><span style="font-size:11px;color:var(--green);">★★★★★ · 13 hours ago</span><div class="chip" style="background:rgba(106,174,232,0.12);color:var(--blue);">No Recent Reply</div></div>
               <div style="font-size:12px;color:var(--text);">Praised food quality, staff, and warm welcome. Expressed loyalty and deep satisfaction.</div>
             </div>
           </div>
@@ -562,11 +600,11 @@
               <span class="s-label">Delivery / pickup options</span>
               <div class="chip green">Both Available ✓</div>
             </div>
-            <div class="s-row" style="background:rgba(201,68,68,0.07);border:1px solid rgba(201,68,68,0.15);">
+            <div class="s-row" style="background:rgba(212,136,42,0.07);border:1px solid rgba(212,136,42,0.15);">
               <span class="s-label">Link from Linktree bio</span>
               <div class="chip red">Not Linked</div>
             </div>
-            <div class="s-row" style="background:rgba(201,68,68,0.07);border:1px solid rgba(201,68,68,0.15);">
+            <div class="s-row" style="background:rgba(212,136,42,0.07);border:1px solid rgba(212,136,42,0.15);">
               <span class="s-label">Link from TikTok bio</span>
               <div class="chip amber">Needs Verification</div>
             </div>
@@ -578,12 +616,12 @@
       <div style="display:flex;flex-direction:column;gap:18px;">
 
         <div class="callout red">
-          <h4>Google Reviews · A Manageable Opportunity</h4>
-          <p>3,653 reviews is a substantial base that proves real customer volume and loyalty. Engaging consistently with reviews · especially recent ones · and launching a structured review generation campaign among satisfied diners would meaningfully strengthen this profile. An active response presence signals to new visitors that the team is attentive and values the experience.</p>
+          <h4>Your Next Customer Reads These Reviews First</h4>
+          <p>Before placing any order, new customers read reviews. 3,653 people have shared their experience · that is a powerful trust signal. Actively engaging with those voices and generating fresh responses turns every review into a conversion tool that works around the clock, long after the meal is done.</p>
         </div>
 
         <div class="card">
-          <div class="card-title">Missing Platforms · Saudi Market Gap</div>
+          <div class="card-title">Where Your Customers Already Are</div>
           <div style="display:flex;flex-direction:column;gap:8px;">
             <div class="s-row" style="background:rgba(100,100,100,0.07);border:1px solid rgba(100,100,100,0.15);">
               <span class="s-label">👥 Facebook · no page found</span>
@@ -609,7 +647,7 @@
         <div class="card" style="flex:1;">
           <div class="card-title">The Full Gap Picture</div>
           <div style="font-size:13px;color:var(--text);line-height:1.85;text-align:center;">
-            Najd Aljanoub has a <strong style="color:var(--white);">working ordering system</strong>, <strong style="color:var(--white);">high-quality food photography</strong>, and <strong style="color:var(--white);">real TikTok video content</strong> · the building blocks are there. What does not exist is the <strong style="color:var(--gold);">distribution layer</strong>: no active Instagram, no Facebook, no Snapchat, a broken bio link, and a Google profile that would benefit from more active review engagement. All of this is fully addressable.
+            The restaurant has real food, real quality, and real customers who love it. What does not exist yet is the <strong style="color:var(--blue);">digital layer</strong> that makes it discoverable · the bridge between the restaurant's quality and the millions of people in Riyadh who are actively looking for exactly what Najd Aljanoub serves. Building that bridge is the entire point of this engagement.
           </div>
         </div>
       </div>
@@ -628,7 +666,7 @@
   <div class="gold-bar"></div>
   <div class="page-header">
     <div class="eyebrow">Section 04 · What Elite Consultant Delivers</div>
-    <div class="h1">The Complete<em> Growth System</em></div>
+    <div class="h1">From Online Absence<em> to Digital Presence</em></div>
     <div class="page-num">05 / 05</div>
   </div>
   <div class="page-body">
@@ -742,9 +780,9 @@
             <div style="font-size:13px;font-weight:600;color:#d990c8;">Instagram</div>
             <div style="font-size:10px;color:var(--text-dim);">Reels Boost · Feed Ads</div>
           </div>
-          <div style="background:rgba(201,68,68,0.08);border:1px solid rgba(201,68,68,0.18);border-radius:3px;padding:12px 22px;text-align:center;">
+          <div style="background:rgba(212,136,42,0.08);border:1px solid rgba(212,136,42,0.18);border-radius:3px;padding:12px 22px;text-align:center;">
             <div style="font-size:20px;margin-bottom:4px;">🎵</div>
-            <div style="font-size:13px;font-weight:600;color:#ff8080;">TikTok</div>
+            <div style="font-size:13px;font-weight:600;color:var(--amber);">TikTok</div>
             <div style="font-size:10px;color:var(--text-dim);">Spark Ads on Best Videos</div>
           </div>
           <div style="background:rgba(255,252,0,0.04);border:1px solid rgba(255,252,0,0.14);border-radius:3px;padding:12px 22px;text-align:center;">
@@ -759,7 +797,7 @@
     <!-- CTA -->
     <div style="background:var(--dark3);border:1px solid rgba(201,169,97,0.2);border-radius:4px;padding:26px 32px;display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap;">
       <div style="font-family:'Playfair Display',serif;font-size:clamp(17px,3vw,24px);font-style:italic;color:var(--gold);line-height:1.4;flex:1;min-width:200px;">
-        "The food is exceptional. The ordering system works.<br>The only thing missing is<span style="color:var(--white);font-style:normal;font-weight:700;"> anyone knowing it exists.</span>"
+        "Najd Aljanoub's best customers<br>are already online.<br>They just haven't found it<span style="color:var(--white);font-style:normal;font-weight:700;"> yet.</span>"
       </div>
       <div style="display:flex;flex-direction:column;align-items:flex-end;gap:10px;flex-shrink:0;">
         <div style="background:var(--gold);color:var(--dark);font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:13px 28px;border-radius:3px;white-space:nowrap;">Next Step: Strategy Session</div>
